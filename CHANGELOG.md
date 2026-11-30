@@ -4,6 +4,14 @@
 
 ## [Unreleased]
 
+
+## 0.1.2 - 2026-11-30
+
+### Fixed
+
+- Fix some bugs in local-s3 implementation
+- Fix class loader confliction problem for netty
+
 ## 0.1.1 - 2026-10-26
 
 ### Fixed
