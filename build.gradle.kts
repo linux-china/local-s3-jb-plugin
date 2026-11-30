@@ -18,10 +18,6 @@ kotlin {
 dependencies {
     implementation("org.mvnsearch:local-s3-rest:2.5.0-SNAPSHOT") {
         exclude(group = "org.jspecify", module = "jspecify")
-        // exclude netty dependencies because bundled with JetBrains platform
-        // exclude(group = "io.netty", module = "netty-transport")
-        // exclude(group = "io.netty", module = "netty-codec-http")
-        // exclude(group = "io.netty", module = "netty-handler")
     }
     // Bundle SLF4J 2.x with the JUL provider (same as the IDE platform, so logs go to idea.log).
     // Big Data Tools RFS (parent classloader via optional depends) ships SLF4J 1.7 + reload4j inside
