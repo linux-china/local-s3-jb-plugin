@@ -22,8 +22,8 @@ dependencies {
     // Bundle SLF4J 2.x with the JUL provider (same as the IDE platform, so logs go to idea.log).
     // Big Data Tools RFS (parent classloader via optional depends) ships SLF4J 1.7 + reload4j inside
     // apache.hadoop.client.jar, whose StaticLoggerBinder fails to initialize and breaks LocalS3.<clinit>.
-    implementation("org.slf4j:slf4j-api:2.0.19")
-    implementation("org.slf4j:slf4j-jdk14:2.0.19")
+    implementation("org.slf4j:slf4j-api:2.0.20")
+    implementation("org.slf4j:slf4j-jdk14:2.0.20")
     testImplementation("junit:junit:4.13.2")
 
     // IntelliJ Platform Gradle Plugin Dependencies Extension - read more: https://plugins.jetbrains.com/docs/intellij/tools-intellij-platform-gradle-plugin-dependencies-extension.html
@@ -41,10 +41,6 @@ tasks {
     // In the test sandbox, the bundled Swagger plugin fails on mixed Jackson versions as soon as JSON Schemas are used.
     prepareTestSandbox {
         disabledPlugins.add("com.intellij.swagger")
-    }
-
-    buildSearchableOptions {
-        enabled = false
     }
 
     patchPluginXml {

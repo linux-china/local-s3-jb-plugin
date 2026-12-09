@@ -1,10 +1,10 @@
 # Build Local S3 plugin
 build-plugin:
-  ./gradlew patchPluginXml buildPlugin
+  ./gradlew patchPluginXml buildPlugin --info
 
 # Rebuild Local S3 plugin
 rebuild-plugin: clean
-  ./gradlew patchPluginXml buildPlugin
+  ./gradlew patchPluginXml buildPlugin --info
 
 # verify Local S3 plugin
 verify: build-plugin
