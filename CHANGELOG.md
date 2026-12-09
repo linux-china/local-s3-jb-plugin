@@ -4,6 +4,14 @@
 
 ## [Unreleased]
 
+## 0.1.3-263 - 2026-12-09
+
+### Added
+
+- Add object annotation actions support
+- Add GetPart action support
+- Fix some bugs
+
 ## 0.1.2-263 - 2026-11-30
 
 ### Fixed
@@ -31,7 +39,8 @@
 - Admin UI: http://127.0.0.1:39090/_admin/ui
 - Web Hosting: http://127.0.0.1:39090
 - Project buckets and seed data: `.locals3.json` at the project root
-- Copy Connection As...: `.env`, DuckDB S3 secret, Spring Boot `application.properties` (Spring Cloud AWS) and AWS CLI profile
+- Copy Connection As...: `.env`, DuckDB S3 secret, Spring Boot `application.properties` (Spring Cloud AWS) and AWS CLI
+  profile
 - Project buckets and seed data declared in `.locals3.json` at the project root
 - Iceberg REST catalog settings: enable/disable and warehouse location
 - Copy Connection As...: PyIceberg `.pyiceberg.yaml`, Spark Iceberg catalog properties and DuckDB Iceberg `ATTACH`
