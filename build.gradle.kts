@@ -44,6 +44,16 @@ tasks {
         disabledPlugins.add("com.intellij.swagger")
     }
 
+    buildSearchableOptions {
+        enabled = false
+    }
+    prepareJarSearchableOptions {
+        enabled = false
+    }
+    jarSearchableOptions {
+        enabled = false
+    }
+
     patchPluginXml {
         version = properties("version")
         sinceBuild.set(properties("pluginSinceBuild"))
