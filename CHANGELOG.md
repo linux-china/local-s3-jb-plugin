@@ -4,6 +4,13 @@
 
 ## [Unreleased]
 
+## 0.1.3 - 2026-12-09
+
+### Added
+
+- Add object annotation actions support
+- Add GetPart action support
+- Fix some bugs
 
 ## 0.1.2 - 2026-11-30
 
