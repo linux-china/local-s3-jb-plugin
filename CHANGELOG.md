@@ -4,6 +4,13 @@
 
 ## [Unreleased]
 
+
+## 0.1.5 - 2026-12-25
+
+### Fixed
+
+- Fix some bugs from local-s3
+
 ## 0.1.4 - 2026-12-18
 
 ### Fixed
